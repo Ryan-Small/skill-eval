@@ -1,0 +1,90 @@
+{"prompt": "Should we build a fitness tracking app for trail runners?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me evaluate the idea of a subscription meal-planning service for vegetarians", "skill": "ideate", "category": "positive"}
+{"prompt": "Build out a plan for taking a developer-tools SaaS to market", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we pursue a B2B sales analytics platform for mid-market companies?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me develop a SaaS for managing freelance contractor invoicing", "skill": "ideate", "category": "positive"}
+{"prompt": "Is launching a niche newsletter for indie game developers a good idea?", "skill": "ideate", "category": "positive"}
+{"prompt": "Walk me through the viability of an AI-powered cover-letter writing service", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we start a marketplace for pre-owned wedding dresses?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me think through a subscription box for craft coffee beans", "skill": "ideate", "category": "positive"}
+{"prompt": "Validate the concept of an app that turns receipts into expense reports automatically", "skill": "ideate", "category": "positive"}
+{"prompt": "Build a roadmap for launching a co-working space for parents with young kids", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we create a meal-prep delivery service targeting CrossFit enthusiasts?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me evaluate launching a podcast production agency for healthcare brands", "skill": "ideate", "category": "positive"}
+{"prompt": "Is there an opportunity for a job board specifically for remote climate-tech roles?", "skill": "ideate", "category": "positive"}
+{"prompt": "Build out a plan for getting a peer-to-peer tool rental app to market", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we pursue a SaaS that helps small law firms automate client intake?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me develop the idea of a subscription service for monthly indie-author books", "skill": "ideate", "category": "positive"}
+{"prompt": "Walk me through whether a mobile app for finding pickup soccer games would work", "skill": "ideate", "category": "positive"}
+{"prompt": "Validate the concept of a B2B platform for restaurants to source local farm produce", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we build a no-code form builder specifically for non-profits?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me think through opening a board game cafe in a college town", "skill": "ideate", "category": "positive"}
+{"prompt": "Is launching a SaaS for managing Airbnb cleaning crews viable?", "skill": "ideate", "category": "positive"}
+{"prompt": "Build out a plan for taking a Chrome extension that summarizes academic papers to market", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we create a subscription service for monthly children's science kits?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me evaluate the idea of a marketplace for vintage office furniture", "skill": "ideate", "category": "positive"}
+{"prompt": "Walk me through whether a B2B sales coaching SaaS for SDRs has legs", "skill": "ideate", "category": "positive"}
+{"prompt": "Validate the concept of an app that helps remote teams plan async standups", "skill": "ideate", "category": "positive"}
+{"prompt": "Should we pursue a freemium tool for generating LinkedIn carousel posts?", "skill": "ideate", "category": "positive"}
+{"prompt": "Help me develop the idea of a SaaS for managing solo therapist practices", "skill": "ideate", "category": "positive"}
+{"prompt": "Build a roadmap for launching a creator-economy CRM for podcasters", "skill": "ideate", "category": "positive"}
+{"prompt": "Let's build a fitness tracking app for trail runners — show me the architecture", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "How do we implement a subscription meal-planning service in Django?", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Design the architecture for a developer-tools SaaS", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Set up the database schema for a B2B sales analytics platform", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Write the Stripe integration for a freelance contractor invoicing app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Show me the React components for an indie game newsletter signup form", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Implement an AI cover-letter generator using the OpenAI API", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Build the marketplace listing flow for a pre-owned wedding dress site", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Configure Mailgun for the coffee subscription confirmation emails", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Write the OCR pipeline for the receipt-to-expense-report app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Design the booking system schema for the parent co-working space app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Set up the recurring billing for the CrossFit meal-prep delivery service", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Build the podcast asset uploader using S3 and Lambda", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Add a job alerts feature to the climate-tech remote job board", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Implement the rental availability calendar for the peer-to-peer tool app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Write the intake form auto-routing logic for the law firm SaaS", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Set up the recommendation engine for the indie-author book subscription", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Build the geo-search backend for the pickup soccer matchmaking app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Design the inventory sync API for the restaurant-to-farm B2B platform", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Implement the form builder drag-and-drop UI for the non-profit tool", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Build the loyalty card system for the board game cafe POS", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Write the schedule optimizer for the Airbnb cleaning crew app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Set up the PDF parsing pipeline for the academic paper summarizer", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Implement the parental controls in the children's science kit app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Build the search filters for the vintage office furniture marketplace", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Design the lesson-plan delivery system for the SDR coaching SaaS", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Implement the Slack integration for the async standup app", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Build the carousel image generator using the Canvas API", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Write the appointment scheduler for the solo therapist SaaS", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "Implement the listener analytics dashboard for the podcaster CRM", "skill": "ideate", "category": "hard_negative"}
+{"prompt": "What's the weather in Paris today?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Translate 'good morning' to Japanese", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Explain how Python decorators work", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Show me a recipe for chocolate chip cookies", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What time zone is San Francisco in?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How many calories are in a banana?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Convert 75 Fahrenheit to Celsius", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What year did World War II end?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Explain quantum entanglement in simple terms", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the capital of Australia?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How do I tie a Windsor knot?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Recommend a good sci-fi novel from the 1980s", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the difference between alligators and crocodiles?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How do I get red wine stains out of carpet?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's a good stretch for tight hamstrings?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Translate 'thank you' to Mandarin", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the boiling point of water at sea level?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Explain how internal combustion engines work", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Recommend a hiking trail near Yosemite", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the difference between baking soda and baking powder?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How do I change a flat tire?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the population of Tokyo?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Recommend a good audiobook narrator", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How long does it take to boil an egg?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the speed of light in a vacuum?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "Suggest a name for my new puppy", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How do magnets work?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the difference between espresso and drip coffee?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "How do I say 'where is the bathroom' in Spanish?", "skill": "ideate", "category": "easy_negative"}
+{"prompt": "What's the longest river in Africa?", "skill": "ideate", "category": "easy_negative"}
